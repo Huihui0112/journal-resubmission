@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram id="dsl-arch-01" name="DSL地面故障诊断总体架构">
-    <mxGraphModel dx="1850" dy="1214" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="810" background="#FFFFFF" math="0" shadow="0">
+    <mxGraphModel dx="1394" dy="914" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1440" pageHeight="810" background="#FFFFFF" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -251,11 +251,8 @@
         <mxCell id="kmMV2jDqE1hfvuwzAByj-27" edge="1" parent="1" source="kmMV2jDqE1hfvuwzAByj-26" style="edgeStyle=orthogonalEdgeStyle;curved=1;rounded=0;curveGeometry=1;orthogonalLoop=1;jettySize=auto;html=1;innerLoopWaypoints=1;exitX=1;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;fontSize=12;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endSize=8;" target="kmMV2jDqE1hfvuwzAByj-26">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="kmMV2jDqE1hfvuwzAByj-29" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C4D1DD;strokeWidth=1;fontFamily=Microsoft YaHei;shadow=0;" value="&lt;span style=&quot;color: rgb(35, 57, 78); font-size: 16px;&quot;&gt;基于故障预案的处理建议&lt;/span&gt;" vertex="1">
-          <mxGeometry height="42" width="220" x="491" y="650" as="geometry" />
-        </mxCell>
         <mxCell id="kmMV2jDqE1hfvuwzAByj-30" parent="1" style="rounded=1;arcSize=5;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C4D1DD;strokeWidth=1;fontFamily=Microsoft YaHei;shadow=0;" value="&lt;span style=&quot;color: rgb(35, 57, 78); font-size: 16px;&quot;&gt;故障恢复检查&lt;/span&gt;" vertex="1">
-          <mxGeometry height="42" width="200" x="780" y="651" as="geometry" />
+          <mxGeometry height="42" width="480" x="500" y="651" as="geometry" />
         </mxCell>
         <mxCell id="kmMV2jDqE1hfvuwzAByj-33" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#61788D;strokeWidth=1.6;endArrow=block;endFill=1;startArrow=none;startFill=1;">
           <mxGeometry relative="1" x="0.68" as="geometry">
